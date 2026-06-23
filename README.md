@@ -26,5 +26,5 @@ Follow these steps to run the application locally on your machine.
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/sne-ha11/pdfAnswerbot.git](https://github.com/sne-ha11/pdfAnswerbot.git)
+git clone [https://github.com/sne-ha11/pdfAnswerbot.git]
 cd pdfAnswerbot
